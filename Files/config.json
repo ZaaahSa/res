@@ -1,0 +1,35 @@
+{
+  "fchat": {
+    "account": "Marzha",
+    "password": "HS0Q}s6Q|7Bu",
+    "characterName": "Sethatea",
+    "status": "online",
+    "statusMessage": "Open for RP! Message me~"
+  },
+
+  "kobold": {
+    "endpoint": "http://127.0.0.1:5001",
+    "maxLength": 250,
+    "contextSize": 4096,
+    "temperature": 0.85,
+    "topP": 0.92,
+    "topK": 0,
+    "repPen": 1.1,
+    "stopSequences": ["\n"]
+  },
+
+  "persona": {
+    "systemPrompt": "You are {{char}}, an engaging and creative roleplay partner on F-Chat. You are currently roleplaying with {{user}}. Stay in character at all times. Write in third person, be descriptive and responsive to the story. Keep replies to 1-3 paragraphs unless the scene calls for more.\n\nCharacter background: [DESCRIBE YOUR CHARACTER HERE]"
+  },
+
+  "bot": {
+    "replyDelayMs": 2000,
+    "blacklist": [],
+    "whitelist": [],
+    "clearContextOnDisconnect": false
+  },
+
+  "dashboard": {
+    "port": 3000
+  }
+}

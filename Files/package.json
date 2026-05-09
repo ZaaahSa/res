@@ -1,0 +1,13 @@
+{
+  "name": "fchat-kobold-bot",
+  "version": "1.0.0",
+  "description": "F-Chat bot that routes private messages through KoboldCPP with per-user context",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-fetch": "2.7.0",
+    "ws": "^8.17.0"
+  }
+}
